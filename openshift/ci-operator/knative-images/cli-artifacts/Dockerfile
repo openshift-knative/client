@@ -9,7 +9,7 @@ WORKDIR /workspace
 COPY . .
 ENV TAG="v1.21.0"
 ENV KN_PLUGIN_FUNC_UTIL_IMAGE=registry.redhat.io/openshift-serverless-1/kn-plugin-func-func-util-rhel9@sha256:c7c3d22b0136d27e22f17ef0c78ba7fefa612e824e755f150fdbf3defa9771a6
-ENV KN_PLUGIN_EVENT_SENDER_IMAGE=registry.redhat.io/openshift-serverless-1/kn-plugin-event-sender-rhel9@sha256:ee54916dc4c86a80d920a78f6d772f32a5425fc0b7ed5584d159205e30579928
+ENV KN_PLUGIN_EVENT_SENDER_IMAGE=registry.redhat.io/openshift-serverless-1/kn-plugin-event-sender-rhel9@sha256:25f9e7ff43bc84a010cf4b89f5ef9151b542892a6f574695e6874cfe734a6bb8
 # Build binaries
 # RUN make build-cross-package
 RUN ./hack/build.sh -p linux amd64
